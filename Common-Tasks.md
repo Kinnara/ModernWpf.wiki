@@ -50,4 +50,4 @@ Use the `ColorPaletteResources` class. For example, edit the `ui:ThemeResources`
     </ResourceDictionary.MergedDictionaries>
 </ui:ThemeResources>
 ```
-Now in the light theme, Green is used as the accent color and "LightGray" is used as the AltHigh color. Colors for the dark theme are set in the same way.
+Now in the light theme, `Green` is used as the accent color and `LightGray` is used as the `AltHigh` color. Colors for the dark theme are set in the same way.
