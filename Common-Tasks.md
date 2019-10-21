@@ -15,3 +15,14 @@ private void Button_Click(object sender, RoutedEventArgs e)
 }
 ```
 Values set on `ThemeManager` will take precedence over values set on `ThemeResources` at runtime.
+## Override the theme at element level
+Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement`. For example:
+```xaml
+<Border
+    Background="{DynamicResource SystemControlBackgroundAltHighBrush}"
+    Padding="12"
+    ui:ThemeManager.RequestedTheme="Dark">
+    <Button Content="Dark theme button" />
+</Border>
+```
+Currently this feature doesn't work correctly at design time.
