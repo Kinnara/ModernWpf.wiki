@@ -26,3 +26,28 @@ Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement
 </Border>
 ```
 Currently this feature doesn't work correctly at design time.
+## Override other predefined colors
+Use the `ColorPaletteResources` class. For example, edit the `ui:ThemeResources` element in App.xaml to following:
+```xaml
+<ui:ThemeResources>
+    <ResourceDictionary.MergedDictionaries>
+        <ui:ThemeDictionary Key="Light">
+            <ResourceDictionary.MergedDictionaries>
+                <ui:ColorPaletteResources
+                    TargetTheme="Light"
+                    Accent="Green"
+                    AltHigh="LightGray" />
+            </ResourceDictionary.MergedDictionaries>
+        </ui:ThemeDictionary>
+        <ui:ThemeDictionary Key="Dark">
+            <ResourceDictionary.MergedDictionaries>
+                <ui:ColorPaletteResources
+                    TargetTheme="Dark"
+                    Accent="Red"
+                    AltHigh="DarkGray" />
+            </ResourceDictionary.MergedDictionaries>
+        </ui:ThemeDictionary>
+    </ResourceDictionary.MergedDictionaries>
+</ui:ThemeResources>
+```
+Now in the light theme, Green is used as the accent color and "LightGray" is used as the AltHigh color. Colors for the dark theme are set in the same way.
