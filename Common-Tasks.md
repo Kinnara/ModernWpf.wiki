@@ -25,7 +25,7 @@ Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement
     <Button Content="Dark theme button" />
 </Border>
 ```
-Currently this feature doesn't work correctly at design time.
+Now this `Border` and its descendants will use the dark theme while the theme used by the rest of the app remains unchanged. Currently this feature doesn't work correctly at design time.
 ## Override other predefined colors
 Use the `ColorPaletteResources` class. For example, edit the `ui:ThemeResources` element in App.xaml to following:
 ```xaml
