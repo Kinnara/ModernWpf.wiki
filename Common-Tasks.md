@@ -30,24 +30,24 @@ Currently this feature doesn't work correctly at design time.
 Use the `ColorPaletteResources` class. For example, edit the `ui:ThemeResources` element in App.xaml to following:
 ```xaml
 <ui:ThemeResources>
-    <ResourceDictionary.MergedDictionaries>
-        <ui:ThemeDictionary Key="Light">
+    <ui:ThemeResources.ThemeDictionaries>
+        <ResourceDictionary x:Key="Light">
             <ResourceDictionary.MergedDictionaries>
                 <ui:ColorPaletteResources
                     TargetTheme="Light"
                     Accent="Green"
                     AltHigh="LightGray" />
             </ResourceDictionary.MergedDictionaries>
-        </ui:ThemeDictionary>
-        <ui:ThemeDictionary Key="Dark">
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Dark">
             <ResourceDictionary.MergedDictionaries>
                 <ui:ColorPaletteResources
                     TargetTheme="Dark"
                     Accent="Red"
                     AltHigh="DarkGray" />
             </ResourceDictionary.MergedDictionaries>
-        </ui:ThemeDictionary>
-    </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </ui:ThemeResources.ThemeDictionaries>
 </ui:ThemeResources>
 ```
 Now in the light theme, `Green` is used as the accent color and `LightGray` is used as the `AltHigh` color. Colors for the dark theme are set in the same way.
