@@ -2,6 +2,7 @@
 The default theme and accent color are as follows:
 * For systems running Windows 10, the system accent color is used. If the Windows version supports the "choose your default app mode" setting, this setting is used; otherwise, the light theme is used.
 * For systems running an earlier version of Windows, the light theme and the color #0078D7 (default blue) are used.
+
 To override the default settings, set properties on the `ThemeResources` class in App.xaml. For example:
 ```xaml
 <ui:ThemeResources RequestedTheme="Dark" AccentColor="Red" />
