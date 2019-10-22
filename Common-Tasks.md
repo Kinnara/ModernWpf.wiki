@@ -7,7 +7,7 @@ To override the default settings, set properties on the `ThemeResources` class i
 ```xaml
 <ui:ThemeResources RequestedTheme="Dark" AccentColor="Red" />
 ```
-Values set this way are applied at both design time and runtime. However, changing them after the app has started takes no effect, nor do they support data binding. To change the theme and accent color at runtime, set properties on the `ThemeManager` class. For example:
+Values set this way are applied at both design time and runtime. If you'd like to change them at runtime, it's usually more convenient to use the `ThemeManager` class, which supports data binding. For example:
 ```cs
 private void Button_Click(object sender, RoutedEventArgs e)
 {
@@ -15,7 +15,6 @@ private void Button_Click(object sender, RoutedEventArgs e)
     ThemeManager.Current.AccentColor = Colors.Red;
 }
 ```
-Values set on `ThemeManager` will take precedence over values set on `ThemeResources` at runtime.
 ## Override the theme at element level
 Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement`. For example:
 ```xaml
