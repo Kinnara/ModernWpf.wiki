@@ -51,3 +51,38 @@ Use the `ColorPaletteResources` class. For example, edit the `ui:ThemeResources`
 </ui:ThemeResources>
 ```
 Now in the light theme, `Green` is used as the accent color and `LightGray` is used as the `AltHigh` color. Colors for the dark theme are set in the same way.
+## Enable IntelliSense for XAML resources
+1. Add an IntellisenseResources.cs file to the project, and edit it to following:
+```cs
+using ModernWpf.DesignTime;
+
+namespace ModernWpfApp1.DesignTime
+{
+    public class IntellisenseResources : IntellisenseResourcesBase
+    {
+    }
+}
+```
+2. Download the [ResourceKeys.xaml](https://github.com/Kinnara/ModernWpf/blob/master/ModernWpf/DesignTime/ResourceKeys.xaml) file and add it to the project.
+3. Edit App.xaml to following:
+```xaml
+<Application
+    ...
+    xmlns:designTime="clr-namespace:ModernWpfApp1.DesignTime">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <designTime:IntellisenseResources>
+                    <designTime:IntellisenseResources.MergedDictionaries>
+                        <ResourceDictionary Source="/DesignTime/ResourceKeys.xaml" />
+                    </designTime:IntellisenseResources.MergedDictionaries>
+                </designTime:IntellisenseResources>
+                <ui:ThemeResources />
+                <ui:XamlControlsResources />
+                ...
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
+```
+4. Alternatively, if you don't want to pollute your App.xaml, you can create a [DesignTimeResources.xaml](https://antonymale.co.uk/design-time-resources-in-wpf.html) file to contain the `IntellisenseResources`.
