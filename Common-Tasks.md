@@ -1,3 +1,8 @@
+#### Contents
+1. [Set the theme and accent color of the app](#set-the-theme-and-accent-color-of-the-app)
+2. [Override the theme at element level](#override-the-theme-at-element-level)
+3. [Override other predefined colors](#override-other-predefined-colors)
+4. [Enable IntelliSense for XAML resources](#enable-intellisense-for-xaml-resources)
 ## Set the theme and accent color of the app
 The default theme and accent color are as follows:
 * For systems running Windows 10, the system accent color is used. If the Windows version supports the "choose your default app mode" setting, this setting is used; otherwise, the light theme is used.
