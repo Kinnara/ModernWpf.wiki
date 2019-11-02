@@ -77,11 +77,7 @@ namespace ModernWpfApp1.DesignTime
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>
-                <designTime:IntellisenseResources>
-                    <designTime:IntellisenseResources.MergedDictionaries>
-                        <ResourceDictionary Source="/DesignTime/ResourceKeys.xaml" />
-                    </designTime:IntellisenseResources.MergedDictionaries>
-                </designTime:IntellisenseResources>
+                <designTime:IntellisenseResources Source="/DesignTime/ResourceKeys.xaml" />
                 <ui:ThemeResources />
                 <ui:XamlControlsResources />
                 ...
