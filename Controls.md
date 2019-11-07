@@ -1,0 +1,45 @@
+## Styled controls
+* Button
+* Calendar
+* CheckBox
+* ComboBox
+* ContextMenu
+* DataGrid
+* DatePicker
+* Expander
+* GroupBox
+* ListBox
+* ListView
+* Menu
+* MenuItem
+* PasswordBox
+* ProgressBar
+* RadioButton
+* RepeatButton
+* RichTextBox
+* ScrollBar
+* ScrollViewer
+* Slider
+* TabControl
+* TextBox
+* ToggleButton
+* ToolTip
+* TreeView
+* Window
+
+## Added controls
+* ContentDialog
+* DropDownButton
+* Flyout
+* FontIcon
+* HyperlinkButton
+* ItemsRepeater
+* LayoutPanel
+* ProgressRing
+* RadioButtons
+* RadioMenuItem
+* SimpleStackPanel
+* SplitButton
+* TitleBar
+* ToggleSwitch
+* TransitionFrame
