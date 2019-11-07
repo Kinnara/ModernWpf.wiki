@@ -27,7 +27,7 @@
 * TreeView
 * Window
 
-## Added controls
+## New controls
 * ContentDialog
 * DropDownButton
 * Flyout
