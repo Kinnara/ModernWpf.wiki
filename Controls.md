@@ -42,5 +42,7 @@
 * SplitButton
 * SymbolIcon
 * TitleBar
+* ThemeShadowChrome
+* ToggleSplitButton
 * ToggleSwitch
 * TransitionFrame
