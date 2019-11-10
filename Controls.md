@@ -40,6 +40,7 @@
 * RadioMenuItem
 * SimpleStackPanel
 * SplitButton
+* SymbolIcon
 * TitleBar
 * ToggleSwitch
 * TransitionFrame
