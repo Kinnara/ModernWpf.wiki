@@ -1,0 +1,1 @@
+![Custom title bar](https://github.com/Kinnara/ModernWpf/blob/master/docs/images/CustomTitleBar.png)
