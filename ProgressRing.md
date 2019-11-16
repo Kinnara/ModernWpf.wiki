@@ -1,0 +1,1 @@
+![ProgressRing](https://github.com/Kinnara/ModernWpf/blob/master/docs/images/Progress.png)
