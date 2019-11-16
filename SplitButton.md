@@ -1,0 +1,1 @@
+![SplitButton](https://github.com/Kinnara/ModernWpf/blob/master/docs/images/SplitButton.png)
