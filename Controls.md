@@ -31,8 +31,8 @@
 * AppBarButton
 * AppBarToggleButton
 * BitmapIcon
-* CommandBar
-* CommandBarFlyout
+* [[CommandBar]]
+* [[CommandBarFlyout]]
 * [[ContentDialog]]
 * [[DropDownButton]]
 * [[Flyout]]
