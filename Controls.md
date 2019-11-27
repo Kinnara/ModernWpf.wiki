@@ -28,6 +28,11 @@
 * Window
 
 ## New controls
+* AppBarButton
+* AppBarToggleButton
+* BitmapIcon
+* CommandBar
+* CommandBarFlyout
 * [[ContentDialog]]
 * [[DropDownButton]]
 * [[Flyout]]
@@ -35,6 +40,7 @@
 * HyperlinkButton
 * [[ItemsRepeater]]
 * LayoutPanel
+* PathIcon
 * [[ProgressRing]]
 * [[RadioButtons]]
 * RadioMenuItem
