@@ -1,0 +1,1 @@
+![CommandBar](https://github.com/Kinnara/ModernWpf/blob/master/docs/images/CommandBar.png)
