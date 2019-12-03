@@ -40,6 +40,7 @@
 * HyperlinkButton
 * [[ItemsRepeater]]
 * LayoutPanel
+* [[NumberBox]]
 * PathIcon
 * [[ProgressRing]]
 * [[RadioButtons]]
