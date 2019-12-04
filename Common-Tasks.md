@@ -90,34 +90,27 @@ Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement
 Now this `Border` and its descendants will use the dark theme while the theme used by the rest of the app remains unchanged. Currently this feature doesn't work correctly at design time.
 
 ## Enable IntelliSense for XAML resources
+(Requires Visual Studio 2019 16.4 or above)
 1. Add an IntellisenseResources.cs file to the project, and edit it to following:
 ```cs
-using ModernWpf.DesignTime;
-
-namespace ModernWpfApp1.DesignTime
+namespace ModernWpfApp1
 {
-    public class IntellisenseResources : IntellisenseResourcesBase
+    public class IntelliSenseResources : ModernWpf.DesignTime.IntellisenseResourcesBase
     {
+        public IntelliSenseResources()
+        {
+        }
     }
 }
 ```
-2. Download the [ResourceKeys.xaml](https://github.com/Kinnara/ModernWpf/blob/master/ModernWpf/DesignTime/ResourceKeys.xaml) file and add it to the project.
-3. Edit App.xaml to following:
+2. Add a [DesignTimeResources.xaml](https://antonymale.co.uk/design-time-resources-in-wpf.html) file to the project, and edit it to following:
 ```xaml
-<Application
-    ...
-    xmlns:designTime="clr-namespace:ModernWpfApp1.DesignTime">
-    <Application.Resources>
-        <ResourceDictionary>
-            <ResourceDictionary.MergedDictionaries>
-                <designTime:IntellisenseResources Source="/DesignTime/ResourceKeys.xaml" />
-                <ui:ThemeResources />
-                <ui:XamlControlsResources />
-                ...
-            </ResourceDictionary.MergedDictionaries>
-        </ResourceDictionary>
-    </Application.Resources>
-</Application>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:ModernWpfApp1">
+    <ResourceDictionary.MergedDictionaries>
+        <local:IntellisenseResources Source="/ModernWpf;component/DesignTime/DesignTimeResources.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>
 ```
-4. Alternatively, if you don't want to pollute your App.xaml, you can create a [DesignTimeResources.xaml](https://antonymale.co.uk/design-time-resources-in-wpf.html) file to contain the `IntellisenseResources`.
-
