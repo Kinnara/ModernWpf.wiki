@@ -8,7 +8,7 @@
 * [[DatePicker]]
 * Expander
 * GroupBox
-* ListBox
+* [[ListBox]]
 * [[ListView]]
 * [[Menu]]
 * [[MenuItem]]
@@ -37,7 +37,7 @@
 * [[DropDownButton]]
 * [[Flyout]]
 * FontIcon
-* HyperlinkButton
+* [[HyperlinkButton]]
 * [[ItemsRepeater]]
 * LayoutPanel
 * [[NumberBox]]
@@ -51,5 +51,5 @@
 * [[TitleBar]]
 * ThemeShadowChrome
 * [[ToggleSplitButton]]
-* ToggleSwitch
+* [[ToggleSwitch]]
 * [[TransitionFrame]]
