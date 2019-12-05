@@ -95,9 +95,9 @@ Now this `Border` and its descendants will use the dark theme while the theme us
 ```cs
 namespace ModernWpfApp1
 {
-    public class IntelliSenseResources : ModernWpf.DesignTime.IntellisenseResourcesBase
+    public class IntellisenseResources : ModernWpf.DesignTime.IntellisenseResourcesBase
     {
-        public IntelliSenseResources()
+        public IntellisenseResources()
         {
         }
     }
