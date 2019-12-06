@@ -77,14 +77,14 @@
     <td>SymbolIcon</td>
   </tr>
   <tr>
+    <td>TextContextMenu</td>
     <td>[[TitleBar]]</td>
     <td>ThemeShadowChrome</td>
     <td>[[ToggleSplitButton]]</td>
-    <td>[[ToggleSwitch]]</td>
   </tr>
   <tr>
+    <td>[[ToggleSwitch]]</td>
     <td>[[TransitionFrame]]</td>
-    <td></td>
     <td></td>
     <td></td>
   </tr>
