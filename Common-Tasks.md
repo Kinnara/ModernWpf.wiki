@@ -87,7 +87,7 @@ Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement
     <Button Content="Dark theme button" />
 </Border>
 ```
-Now this `Border` and its descendants will use the dark theme while the theme used by the rest of the app remains unchanged. Currently this feature doesn't work correctly at design time.
+Now this `Border` and its descendants will use the dark theme while the theme used by the rest of the app remains unchanged. Note: This feature sometimes doesn't work correctly at design time.
 
 ## Enable IntelliSense for XAML resources
 (Requires Visual Studio 2019 16.4 or above)
