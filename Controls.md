@@ -77,7 +77,7 @@
     <td>SymbolIcon</td>
   </tr>
   <tr>
-    <td>TextContextMenu</td>
+    <td>[[TextContextMenu]]</td>
     <td>[[TitleBar]]</td>
     <td>ThemeShadowChrome</td>
     <td>[[ToggleSplitButton]]</td>
