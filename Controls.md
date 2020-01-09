@@ -4,7 +4,7 @@
     <td>Button</td>
     <td>[[Calendar]]</td>
     <td>CheckBox</td>
-    <td>ComboBox</td>
+    <td>[[ComboBox]]</td>
   </tr>
   <tr>
     <td>[[ContextMenu]]</td>
@@ -31,9 +31,9 @@
     <td>ScrollViewer</td>
   </tr>
   <tr>
-    <td>Slider</td>
+    <td>[[Slider]]</td>
     <td>[[TabControl]]</td>
-    <td>TextBox</td>
+    <td>[[TextBox]]</td>
     <td>ToggleButton</td>
   </tr>
   <tr>
@@ -44,11 +44,11 @@
   </tr>
 </table>
 
-## New controls
+## Additional controls
 <table>
   <tr>
-    <td>AppBarButton</td>
-    <td>AppBarToggleButton</td>
+    <td>[[AppBarButton]]</td>
+    <td>[[AppBarToggleButton]]</td>
     <td>BitmapIcon</td>
     <td>[[CommandBar]]</td>
   </tr>
@@ -71,21 +71,21 @@
     <td>[[RadioButtons]]</td>
   </tr>
   <tr>
-    <td>RadioMenuItem</td>
-    <td>SimpleStackPanel</td>
+    <td>[[RadioMenuItem]]</td>
+    <td>[[RatingControl]]</td>
+    <td>[[SimpleStackPanel]]</td>
     <td>[[SplitButton]]</td>
-    <td>SymbolIcon</td>
   </tr>
   <tr>
+    <td>SymbolIcon</td>
     <td>[[TextContextMenu]]</td>
     <td>[[TitleBar]]</td>
     <td>ThemeShadowChrome</td>
-    <td>[[ToggleSplitButton]]</td>
   </tr>
   <tr>
+    <td>[[ToggleSplitButton]]</td>
     <td>[[ToggleSwitch]]</td>
     <td>[[TransitionFrame]]</td>
-    <td></td>
     <td></td>
   </tr>
 </table>
