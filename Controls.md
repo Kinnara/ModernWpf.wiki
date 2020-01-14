@@ -40,52 +40,63 @@
     <td>ToolTip</td>
     <td>[[TreeView]]</td>
     <td>Window</td>
-    <td></td>
   </tr>
 </table>
 
 ## Additional controls
 <table>
   <tr>
+    <td>[[AutoSuggestBox]]</td>
     <td>[[AppBarButton]]</td>
     <td>[[AppBarToggleButton]]</td>
-    <td>BitmapIcon</td>
-    <td>[[CommandBar]]</td>
+    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.bitmapicon">BitmapIcon</a></td>
   </tr>
   <tr>
+    <td>[[CommandBar]]</td>
     <td>[[CommandBarFlyout]]</td>
     <td>[[ContentDialog]]</td>
     <td>[[DropDownButton]]</td>
-    <td>[[Flyout]]</td>
   </tr>
   <tr>
-    <td>FontIcon</td>
+    <td>[[Flyout]]</td>
+    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.fonticon">FontIcon</a></td>
     <td>[[HyperlinkButton]]</td>
     <td>[[ItemsRepeater]]</td>
-    <td>LayoutPanel</td>
   </tr>
   <tr>
+    <td><a href="https://docs.microsoft.com/en-us/windows/uwp/design/layout/attached-layouts">LayoutPanel</a></td>
     <td>[[NumberBox]]</td>
-    <td>PathIcon</td>
+    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.pathicon">PathIcon</a></td>
+    <td>[[PersonPicture]]</td>
+  </tr>
+  <tr>
     <td>[[ProgressRing]]</td>
     <td>[[RadioButtons]]</td>
-  </tr>
-  <tr>
     <td>[[RadioMenuItem]]</td>
     <td>[[RatingControl]]</td>
+  </tr>
+  <tr>
     <td>[[SimpleStackPanel]]</td>
     <td>[[SplitButton]]</td>
+    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.symbolicon">SymbolIcon</a></td>
+    <td>[[TextContextMenu]]</td>
   </tr>
   <tr>
-    <td>SymbolIcon</td>
-    <td>[[TextContextMenu]]</td>
     <td>[[TitleBar]]</td>
     <td>ThemeShadowChrome</td>
-  </tr>
-  <tr>
     <td>[[ToggleSplitButton]]</td>
     <td>[[ToggleSwitch]]</td>
+  </tr>
+  <tr>
     <td>[[TransitionFrame]]</td>
-    <td></td>
+  </tr>
+</table>
+
+## MahApps.Metro-based controls
+<table>
+  <tr>
+    <td>[[FlipView]]</td>
+    <td>[[HamburgerMenuEx]]</td>
+    <td>[[SimpleTimePicker]]</td>
   </tr>
 </table>
