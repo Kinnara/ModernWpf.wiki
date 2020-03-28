@@ -3,9 +3,9 @@
 
 [Set the theme and accent color of the app](#set-the-theme-and-accent-color-of-the-app)
 
-[Override the theme at element level](#override-the-theme-at-element-level)
+[Override predefined colors](#override-predefined-colors)
 
-[Override other predefined colors](#override-other-predefined-colors)
+[Override the theme at element level](#override-the-theme-at-element-level)
 
 [Enable IntelliSense for XAML resources](#enable-intellisense-for-xaml-resources)
 
