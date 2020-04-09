@@ -90,27 +90,14 @@ Set the `ThemeManager.RequestedTheme` attached property on any `FrameworkElement
 Now this `Border` and its descendants will use the dark theme while the theme used by the rest of the app remains unchanged. Note: This feature sometimes doesn't work correctly at design time.
 
 ## Enable IntelliSense for XAML resources
-(Requires Visual Studio 2019 16.4 or above)
-1. Add an IntellisenseResources.cs file to the project, and edit it to following:
-```cs
-namespace ModernWpfApp1
-{
-    public class IntellisenseResources : ModernWpf.DesignTime.IntellisenseResourcesBase
-    {
-        public IntellisenseResources()
-        {
-        }
-    }
-}
-```
-2. Add a [DesignTimeResources.xaml](https://antonymale.co.uk/design-time-resources-in-wpf.html) file to the project, and edit it to following:
+Add a [DesignTimeResources.xaml](https://antonymale.co.uk/design-time-resources-in-wpf.html) file to the project, and edit it to following:
 ```xaml
 <ResourceDictionary
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:local="clr-namespace:ModernWpfApp1">
+    xmlns:ui="http://schemas.modernwpf.com/2019">
     <ResourceDictionary.MergedDictionaries>
-        <local:IntellisenseResources Source="/ModernWpf;component/DesignTime/DesignTimeResources.xaml" />
+        <ui:IntellisenseResources Source="/ModernWpf;component/DesignTime/DesignTimeResources.xaml" />
     </ResourceDictionary.MergedDictionaries>
 </ResourceDictionary>
 ```
