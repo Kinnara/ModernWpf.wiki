@@ -83,7 +83,7 @@
   </tr>
   <tr>
     <td>[[TitleBar]]</td>
-    <td>ThemeShadowChrome</td>
+    <td>[[ThemeShadowChrome]]</td>
     <td>[[ToggleSplitButton]]</td>
     <td>[[ToggleSwitch]]</td>
   </tr>
