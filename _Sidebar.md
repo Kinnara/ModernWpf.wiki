@@ -6,8 +6,8 @@
 
 ##### [[Dragablz Integration]]
 
-##### [[Fluent.Ribbon Integration]]
-
 ##### [[FluentWPF Integration]]
+
+##### [[Fluent.Ribbon Integration]]
 
 ##### [[PowerShell Example]]
