@@ -1,11 +1,13 @@
-##### [[Controls|Controls]]
+##### [[Controls]]
 
-##### [[Common Tasks|Common Tasks]]
+##### [[Common Tasks]]
 
-##### [[MahApps.Metro Integration|MahApps.Metro Integration]]
+##### [[MahApps.Metro Integration]]
 
-##### [[Fluent.Ribbon Integration|Fluent.Ribbon Integration]]
+##### [[Dragablz Integration]]
 
-##### [[FluentWPF Integration|FluentWPF Integration]]
+##### [[Fluent.Ribbon Integration]]
 
-##### [[PowerShell Example|PowerShell Example]]
+##### [[FluentWPF Integration]]
+
+##### [[PowerShell Example]]
