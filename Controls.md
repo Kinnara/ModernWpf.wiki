@@ -10,10 +10,10 @@
     <td>[[ContextMenu]]</td>
     <td>[[DataGrid]]</td>
     <td>[[DatePicker]]</td>
-    <td>Expander</td>
+    <td>[[Expander]]</td>
   </tr>
   <tr>
-    <td>GroupBox</td>
+    <td>[[GroupBox]]</td>
     <td>[[ListBox]]</td>
     <td>[[ListView]]</td>
     <td>[[Menu]]</td>
