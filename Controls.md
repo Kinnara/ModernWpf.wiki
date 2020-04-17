@@ -78,16 +78,17 @@
   <tr>
     <td>[[SimpleStackPanel]]</td>
     <td>[[SplitButton]]</td>
+    <td>[[SplitView]]</td>
     <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.symbolicon">SymbolIcon</a></td>
-    <td>[[TextContextMenu]]</td>
   </tr>
   <tr>
+    <td>[[TextContextMenu]]</td>
     <td>[[TitleBar]]</td>
     <td>[[ThemeShadowChrome]]</td>
     <td>[[ToggleSplitButton]]</td>
-    <td>[[ToggleSwitch]]</td>
   </tr>
   <tr>
+    <td>[[ToggleSwitch]]</td>
     <td>[[TransitionFrame]]</td>
   </tr>
 </table>
