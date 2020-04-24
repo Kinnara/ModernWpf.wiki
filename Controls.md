@@ -65,29 +65,30 @@
   </tr>
   <tr>
     <td><a href="https://docs.microsoft.com/en-us/windows/uwp/design/layout/attached-layouts">LayoutPanel</a></td>
+    <td><a href="https://docs.microsoft.com/en-us/windows/uwp/design/controls-and-patterns/navigationview">NavigationView</a></td>
     <td>[[NumberBox]]</td>
     <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.pathicon">PathIcon</a></td>
-    <td>[[PersonPicture]]</td>
   </tr>
   <tr>
+    <td>[[PersonPicture]]</td>
     <td>[[ProgressRing]]</td>
     <td>[[RadioButtons]]</td>
     <td>[[RadioMenuItem]]</td>
-    <td>[[RatingControl]]</td>
   </tr>
   <tr>
+    <td>[[RatingControl]]</td>
     <td>[[SimpleStackPanel]]</td>
     <td>[[SplitButton]]</td>
     <td>[[SplitView]]</td>
-    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.symbolicon">SymbolIcon</a></td>
   </tr>
   <tr>
+    <td><a href="https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls.symbolicon">SymbolIcon</a></td>
     <td>[[TextContextMenu]]</td>
     <td>[[TitleBar]]</td>
     <td>[[ThemeShadowChrome]]</td>
-    <td>[[ToggleSplitButton]]</td>
   </tr>
   <tr>
+    <td>[[ToggleSplitButton]]</td>
     <td>[[ToggleSwitch]]</td>
     <td>[[TransitionFrame]]</td>
   </tr>
