@@ -6,3 +6,4 @@ Welcome to the ModernWPF wiki!
 ### [[FluentWPF Integration]]
 ### [[Fluent.Ribbon Integration]]
 ### [[PowerShell Sample]]
+### [[Multiple Windows, Multiple Threads Sample]]
