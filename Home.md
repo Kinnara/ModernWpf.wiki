@@ -5,4 +5,4 @@ Welcome to the ModernWPF wiki!
 ### [[Dragablz Integration]]
 ### [[FluentWPF Integration]]
 ### [[Fluent.Ribbon Integration]]
-### [[PowerShell Example]]
+### [[PowerShell Sample]]
