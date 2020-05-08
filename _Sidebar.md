@@ -10,4 +10,6 @@
 
 ##### [[Fluent.Ribbon Integration]]
 
-##### [[PowerShell Example]]
+##### [[PowerShell Sample]]
+
+##### [[Multiple Windows, Multiple Threads Sample]]
