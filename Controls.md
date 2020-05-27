@@ -98,7 +98,6 @@
 <table>
   <tr>
     <td>[[FlipView]]</td>
-    <td>[[HamburgerMenuEx]]</td>
     <td>[[SimpleTimePicker]]</td>
   </tr>
 </table>
