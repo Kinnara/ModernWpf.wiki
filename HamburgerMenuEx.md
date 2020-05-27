@@ -1,1 +1,0 @@
-![HamburgerMenuEx](https://github.com/Kinnara/ModernWpf/blob/master/docs/images/HamburgerMenuEx.png)
